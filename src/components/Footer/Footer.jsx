@@ -1,8 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
-function footer() {
-  return (
+
      function Footer() {
     return (
         <footer className="bg-white border-y">
@@ -160,10 +159,10 @@ function footer() {
                 </div>
             </div>
         </footer>
-    );
-}
+    )
 
-  )
+
+
 }
 
 export default footer

@@ -1,7 +1,6 @@
 import React from 'react'
 
-function Contact() {
-  return (
+
     function Contact() {
     return (
         <div className="relative flex items-top justify-center min-h-[700px] bg-white sm:items-center sm:pt-0">
@@ -140,10 +139,10 @@ function Contact() {
                 </div>
             </div>
         </div>
-    );
-}
+    )
 
-  )
+
+  
 }
 
 export default Contact

@@ -1,7 +1,6 @@
 import React from 'react'
 
-function about() {
-  return (
+
     function About() {
     return (
         <div className="py-16 bg-white">
@@ -30,9 +29,9 @@ function about() {
                 </div>
             </div>
         </div>
-    );
+    )
 }
-  )
-}
+  
 
-export default about
+
+export default About;

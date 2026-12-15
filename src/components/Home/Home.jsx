@@ -1,8 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
-function home() {
-  return (
+
    function Home() {
     return (
         <div className="mx-auto w-full max-w-7xl">
@@ -44,10 +43,10 @@ function home() {
 
             <h1 className="text-center text-2xl sm:text-5xl py-10 font-medium">Lorem Ipsum Yojo</h1>
         </div>
-    );
-}
+    )
 
-  )
+
+  
 }
 
 export default home
