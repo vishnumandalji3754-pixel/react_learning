@@ -43,10 +43,10 @@ import { Link } from 'react-router-dom'
 
             <h1 className="text-center text-2xl sm:text-5xl py-10 font-medium">Lorem Ipsum Yojo</h1>
         </div>
-    )
+    );
 
 
   
 }
 
-export default home
+export default Home;

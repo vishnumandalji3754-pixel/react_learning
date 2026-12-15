@@ -159,10 +159,10 @@ import { Link } from 'react-router-dom'
                 </div>
             </div>
         </footer>
-    )
+    );
 
 
 
 }
 
-export default footer
+export default Footer
